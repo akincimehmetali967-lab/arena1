@@ -1,0 +1,7 @@
+{
+  "appId": "com.arenaduel.game",
+  "appName": "Arena Duel",
+  "webDir": "www",
+  "backgroundColor": "#86b6ea",
+  "android": { "allowMixedContent": false }
+}
